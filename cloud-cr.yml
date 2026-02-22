@@ -1,0 +1,10 @@
+apiVersion: piyushcloud.com/v1
+kind: CloudBatch
+metadata:
+  name: junoon-batch-9
+spec:
+  name: Cloud-Zero To hero Junoon Batch 9
+  duration: 5 months
+  plateform: piyushcloud.com
+  mode: Live as always
+

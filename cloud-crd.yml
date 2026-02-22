@@ -1,0 +1,42 @@
+apiVersion: apiextensions.k8s.io/v1
+kind: CustomResourceDefinition
+metadata:
+  name: cloudbatches.piyushcloud.com
+spec:
+  group: piyushcloud.com
+  names:
+    plural: cloudbatches
+    singular: cloudbatch
+    kind: CloudBatch
+    shortNames:
+      - junoon
+      - batches
+      - tws
+  scope: Namespaced
+  versions:
+    - name: v1
+      served: true
+      storage: true
+      schema:
+        openAPIV3Schema:
+          type: object
+          properties:
+            spec:
+              type: object
+              properties:
+                name:
+                  type: string
+                  description:  "this is the name of cloud batch"
+                duration:
+                  type: string
+                  description: "this is duration of cloud batch"
+                mode:
+                  type: string
+                  description: "this is mode of the batch eg. live/recorded"
+                plateform:
+                  type: string
+                  description: "this is the plateform of the batch"
+
+
+
+
